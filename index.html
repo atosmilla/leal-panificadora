@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leal Panificadora e Confeitaria · Barra Velha</title>
+<meta name="description" content="Pães, salgados, doces, tortas e bolos por encomenda no São Cristóvão, em Barra Velha (SC). Aberta todos os dias. WhatsApp (47) 99171-2466.">
+<!-- Versão prévia: tirar a linha abaixo quando o cliente aprovar o site -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16181d">
+<meta property="og:title" content="Leal Panificadora e Confeitaria · Barra Velha">
+<meta property="og:description" content="Do primeiro pão da manhã ao bolo da festa. Aberta todos os dias.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%2316181d'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23d2ad68' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='32' text-anchor='middle' fill='%23d2ad68'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Great+Vibes&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --grafite:#16181d;   /* moldura da fachada */
+  --grafite-2:#23262e;
+  --ouro:#d2ad68;      /* selo da marca */
+  --ouro-2:#e6c88c;
+  --madeira:#7b4a2d;   /* ripado da fachada */
+  --creme:#f8f3ea;
+  --areia:#efe5d4;
+  --morango:#9c2531;   /* red velvet */
+  --tinta:#221d18;
+  --suave:#5d544a;
+  --display:"Fraunces",Georgia,serif;
+  --script:"Great Vibes",cursive;
+  --body:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--tinta);font:500 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,figure,blockquote{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.4vw,50px);letter-spacing:-.01em}
+h3{font-size:23px}
+em{font-style:italic;font-weight:500;color:var(--ouro)}
+section{scroll-margin-top:76px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.bloco{padding:clamp(64px,9vw,116px) 0}
+.escuro{background:var(--grafite);color:var(--creme)}
+.sub{margin-top:14px;max-width:56ch;color:var(--suave)}
+.escuro .sub{color:#c4beb3}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.pular{position:absolute;left:-999px;top:8px;background:#fff;color:var(--tinta);padding:10px 16px;z-index:99}
+.pular:focus{left:8px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:2px solid var(--ouro);border-radius:999px;background:var(--ouro);color:var(--grafite);font:800 16px/1.2 var(--body);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:var(--ouro-2);border-color:var(--ouro-2)}
+.btn:active{transform:translateY(2px)}
+.btn.linha{background:transparent;color:inherit}
+.btn.linha:hover{background:var(--ouro);color:var(--grafite);border-color:var(--ouro)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* topo */
+header{position:sticky;top:0;z-index:40;background:rgba(22,24,29,.96);color:var(--creme);border-bottom:1px solid rgba(210,173,104,.25)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:74px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.selo{display:grid;place-items:center;flex:none;width:52px;height:52px;border:1.5px solid var(--ouro);border-radius:50%;box-shadow:inset 0 0 0 3px var(--grafite),inset 0 0 0 4px rgba(210,173,104,.5);color:var(--ouro);font:400 24px/1 var(--script);padding-top:3px}
+.marca b{display:block;font:800 11.5px/1.45 var(--body);letter-spacing:.16em;text-transform:uppercase}
+.marca span.s{display:block;font-size:11px;color:var(--ouro);letter-spacing:.1em}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--ouro)}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+
+/* capa */
+.capa{padding:clamp(44px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.capa .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.estado{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid rgba(248,243,234,.2);border-radius:999px;font-size:14px;font-weight:700;margin-bottom:24px}
+.estado i{width:10px;height:10px;border-radius:50%;background:#8b8f98}
+.estado.aberto i{background:#5fd08a;box-shadow:0 0 0 4px rgba(95,208,138,.2)}
+.capa p.lead{margin-top:22px;font-size:19px;color:#d3cdc2;max-width:44ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.nota{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:15px;color:#c4beb3}
+.nota strong{font:600 34px/1 var(--display);color:var(--creme)}
+.estrelas{color:var(--ouro);letter-spacing:2px}
+
+/* vitrais: a grade de janelas pretas da fachada */
+.vitrais{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:240px 240px;gap:8px;padding:8px;background:#07080a;border:1px solid rgba(210,173,104,.45);border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.foto{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--madeira),#4a2c1b)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto.falhou img{display:none}
+.vitrais .alta{grid-row:span 2}
+
+/* madeira */
+.ripado{height:22px;background:repeating-linear-gradient(90deg,#7b4a2d 0 46px,#5d361f 46px 49px,#8a5534 49px 96px,#5d361f 96px 99px)}
+
+/* da casa */
+.itens{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.item{background:#fff;border:1px solid #e6dccb;border-radius:14px;padding:28px}
+.item svg{width:40px;height:40px;color:var(--madeira);margin-bottom:18px}
+.item p{margin-top:8px;color:var(--suave);font-size:16px}
+.balcao{margin-top:18px;border-radius:14px;height:clamp(240px,38vw,440px)}
+
+/* destaque red velvet */
+.destaque{background:var(--morango);color:#fff6ee}
+.destaque .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+.destaque .foto{height:clamp(320px,42vw,500px);border-radius:240px 240px 14px 14px}
+.destaque em{color:var(--ouro-2)}
+.destaque p{margin-top:18px;max-width:46ch;color:#f6dcd6}
+.destaque blockquote{margin-top:26px;font:italic 500 23px/1.4 var(--display)}
+.destaque cite{display:block;margin-top:8px;font:700 14px var(--body);color:#f0c9c2}
+
+/* encomendas */
+.encomenda{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.passos{list-style:none;padding:0;margin:34px 0 0;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:16px;padding:16px 0;border-top:1px solid #ded2be}
+.passos li::before{content:counter(p);flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--grafite);color:var(--ouro);font:600 18px var(--display)}
+form{background:#fff;border:1px solid #e6dccb;border-radius:18px;padding:clamp(22px,3.4vw,36px);box-shadow:0 20px 50px rgba(80,55,30,.10)}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend,.rotulo{display:block;font-weight:800;font-size:15px;margin-bottom:10px;padding:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:8px}
+.opcoes label{cursor:pointer}
+.opcoes input{position:absolute;opacity:0;pointer-events:none}
+.opcoes span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid #d8cab2;border-radius:999px;font-weight:700;font-size:15px;transition:background .15s,border-color .15s}
+.opcoes input:checked + span{background:var(--grafite);border-color:var(--grafite);color:var(--ouro-2)}
+.opcoes input:focus-visible + span{outline:3px solid var(--ouro);outline-offset:2px}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+input[type=date],input[type=number],textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid #d8cab2;border-radius:10px;background:#fffdf9;color:var(--tinta);font:500 16px var(--body)}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%;margin-top:18px;background:var(--grafite);border-color:var(--grafite);color:var(--ouro-2)}
+form .btn:hover{background:var(--grafite-2);border-color:var(--grafite-2)}
+.miudo{margin-top:12px;font-size:13.5px;color:var(--suave);text-align:center}
+
+/* salão */
+.salao{background:var(--areia)}
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:42px}
+.galeria figure{display:flex;flex-direction:column;gap:10px}
+.galeria .foto{height:400px;border-radius:12px}
+.galeria figcaption{font-size:14px;font-weight:700;color:var(--suave)}
+
+/* avaliações */
+.depos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+.depos figure{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:28px;border:1px solid rgba(210,173,104,.3);border-radius:14px;background:var(--grafite-2)}
+.depos blockquote{font:500 20px/1.45 var(--display)}
+.depos figcaption{font-size:14px;font-weight:700;color:#c4beb3}
+
+/* visita */
+.visita{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px)}
+address{font-style:normal;margin-top:20px;font-size:19px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:26px}
+td{padding:11px 4px;border-top:1px solid #ded2be}
+td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+tr.hoje td{background:var(--areia);color:var(--morango);font-weight:800}
+.extras{margin-top:16px;font-size:15px;color:var(--suave)}
+.visita .btn.linha{border-color:var(--grafite)}
+.lado{display:flex;flex-direction:column;gap:14px}
+.lado .foto{height:300px;border-radius:14px}
+.mapa{position:relative;flex:1;min-height:300px;border-radius:14px;overflow:hidden;background:var(--areia)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+footer{background:var(--grafite);color:#c4beb3;padding:56px 0 40px;font-size:15px;text-align:center}
+footer .logo{font:400 66px/1 var(--script);color:var(--ouro)}
+footer p{margin-top:10px}
+footer .previa{margin-top:28px;padding-top:22px;border-top:1px solid rgba(248,243,234,.12);font-size:13.5px}
+.barra{display:none}
+
+@media (max-width:900px){
+  nav,header .btn{display:none}
+  .capa .wrap,.destaque .wrap,.encomenda,.visita{grid-template-columns:1fr}
+  .vitrais{grid-template-rows:180px 180px}
+  .itens,.depos{grid-template-columns:1fr 1fr}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria figure:first-child{grid-column:span 2}
+  .galeria .foto{height:280px}
+  .barra{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--grafite);border-top:1px solid rgba(210,173,104,.35);color:var(--creme)}
+  .barra .btn{min-height:48px;padding:8px 10px}
+  body{padding-bottom:76px}
+}
+@media (max-width:600px){
+  .itens,.depos{grid-template-columns:1fr}
+  .vitrais{grid-template-rows:150px 150px}
+  .acoes .btn{flex:1 1 100%}
+}
+@media (max-width:420px){
+  .dupla{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="zap" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.100-1.350A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.400-4.300-1.200l-.300-.200-3 .800.800-2.900-.200-.300A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.250-.120-1.450-.720-1.680-.800-.220-.080-.390-.120-.550.120-.160.250-.630.800-.780.970-.140.160-.290.180-.530.060a6.700 6.700 0 0 1-3.350-2.930c-.250-.430.250-.400.720-1.340.080-.160.040-.310-.020-.430-.060-.120-.550-1.340-.760-1.830-.200-.480-.400-.420-.550-.420h-.470a.900.900 0 0 0-.660.310c-.220.250-.860.840-.860 2.050s.880 2.380 1 2.550c.120.160 1.740 2.650 4.210 3.720.590.250 1.050.400 1.400.520.590.190 1.130.160 1.550.100.470-.070 1.450-.600 1.660-1.170.200-.580.200-1.070.140-1.170-.060-.100-.220-.160-.470-.290z"/></symbol>
+  <symbol id="rota" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.700-7-11a7 7 0 0 1 14 0c0 5.300-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#conteudo">
+      <span class="selo" aria-hidden="true">Leal</span>
+      <span><b>Leal Panificadora</b><span class="s">&amp; Confeitaria · Barra Velha</span></span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#da-casa">Da casa</a>
+      <a href="#encomendas">Encomendas</a>
+      <a href="#salao">Salão</a>
+      <a href="#visite">Onde estamos</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5547991712466?text=Oi!%20Vim%20pelo%20site." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="capa escuro">
+  <div class="wrap">
+    <div>
+      <p class="estado" id="estado"><i aria-hidden="true"></i><span>Aberta todos os dias, até as 20h30</span></p>
+      <h1>Do primeiro pão da manhã ao <em>bolo da festa.</em></h1>
+      <p class="lead">Panificadora e confeitaria no São Cristóvão, em Barra Velha. Pães, salgados, doces e tortas, com mesas no andar de cima para tomar um café sem pressa.</p>
+      <div class="acoes">
+        <a class="btn" href="#encomendas">Fazer uma encomenda</a>
+        <a class="btn linha" href="https://www.google.com/maps/dir/?api=1&destination=-26.648031,-48.6875793" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#rota"/></svg>Como chegar</a>
+      </div>
+      <div class="nota">
+        <strong>4,5</strong>
+        <span><span class="estrelas" aria-hidden="true">★★★★★</span><br>395 avaliações no Google</span>
+      </div>
+    </div>
+    <div class="vitrais">
+      <figure class="foto alta"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SisGh8QAKCGhKMhcF0U9NhfHp7Lqxkfh12pwN0SV_QAyt5ziPgiSDqoKuXXOZP5Ltz32Zi_J3aBpealnaUJNUW26wHSIkFVCorpdvCJmruSPWbNpoEv45B-Q-4m28A7H1L36Ao8YdPadw=w800-h1066-k-no" alt="Fatias de torta red velvet decoradas com morango na vitrine" referrerpolicy="no-referrer"></figure>
+      <figure class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwENXpTsm7RJiZqmGIPK8K0MzkWf0CloiIypQRc09gR8pi55xtnvmGiK9lWWayxx-twM2x7qHL42uJbsyNPyXHEPuCrGRSWGlpzlh6JlSbduubY5NFmP7I6XawdDfM_q-erxshVlOmgs8=w700-h700-k-no" alt="Doces cobertos com chocolate na vitrine" referrerpolicy="no-referrer"></figure>
+      <figure class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TysL9B6pcSmsGbF0s_Bf6lguZQbRd8njSpQb8FJ5IOZXY0yUHfBVbIUjZ2yh0wZicHkBUnX411Jk4dJwRBUsY4UpiZLIzTyxr3Ldfm0XZae_dPgEqCB5w8d8jVpKovzeNSceRoPbBhZZ4=w900-h675-k-no" alt="Fachada da Leal, com janelas de vidro, madeira e o selo da marca" referrerpolicy="no-referrer"></figure>
+    </div>
+  </div>
+</section>
+<div class="ripado" aria-hidden="true"></div>
+
+<section class="bloco" id="da-casa">
+  <div class="wrap">
+    <h2>O que sai do balcão</h2>
+    <p class="sub">Para levar para casa ou comer aqui mesmo.</p>
+    <div class="itens">
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 24c0-8 8-12 18-12s18 4 18 12c0 3-2 4-4 4v8a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3v-8c-2 0-4-1-4-4z"/><path d="M18 18l-3 6M27 18l-3 6M36 18l-3 6"/></svg>
+        <h3>Pães</h3>
+        <p>O pão francês de todo dia e os pães para a mesa do café.</p>
+      </article>
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7c7 8 14 16 14 23 0 7-6 11-14 11s-14-4-14-11c0-7 7-15 14-23z"/><path d="M18 31c1 3 3 4 6 4"/></svg>
+        <h3>Salgados</h3>
+        <p>Salgados e pão de queijo para o lanche, a viagem ou a reunião.</p>
+      </article>
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 24h20l-3 16H17z"/><path d="M12 24c0-5 4-6 6-6 0-4 3-7 6-7s6 3 6 7c2 0 6 1 6 6z"/><path d="M24 11V7"/></svg>
+        <h3>Doces</h3>
+        <p>Docinhos e sobremesas na vitrine, para adoçar a tarde.</p>
+      </article>
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40V25h32v15zM5 40h38"/><path d="M8 31c4 4 8 4 11 0 3 4 7 4 10 0 3 4 7 4 11 0M24 25V15"/><path d="M24 7c3 3 3 7 0 8-3-1-3-5 0-8z"/></svg>
+        <h3>Tortas e bolos</h3>
+        <p>Fatias na vitrine e bolos de aniversário por encomenda.</p>
+      </article>
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10zM34 23h3a5 5 0 0 1 0 10h-4M17 6c-2 3 2 5 0 8M26 6c-2 3 2 5 0 8"/></svg>
+        <h3>Café</h3>
+        <p>Café da manhã e café da tarde, no salão do andar de cima.</p>
+      </article>
+      <article class="item">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17h30l-3 24H12zM17 17a7 8 0 0 1 14 0"/></svg>
+        <h3>Para levar junto</h3>
+        <p>Bebidas e mercearia, para resolver o que falta numa parada só.</p>
+      </article>
+    </div>
+    <figure class="foto balcao"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T1Y3rntPXWbhm1FskIOtA8CUG_MfGVvdmWE2EJ9-Kyk3eERqIk5BiL_tL5E-TZubbRzYnHZ-X9c_UJBPIAycOOyVyMyCjo8ISLWwflJRJI3Eo_p8PPrc_VEfl7jxDLN3exG1BidjGElRnc=w1600-h1200-k-no" alt="Balcão da padaria com as vitrines de pães, salgados e doces" loading="lazy" referrerpolicy="no-referrer"></figure>
+  </div>
+</section>
+
+<section class="bloco destaque">
+  <div class="wrap">
+    <figure class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SisGh8QAKCGhKMhcF0U9NhfHp7Lqxkfh12pwN0SV_QAyt5ziPgiSDqoKuXXOZP5Ltz32Zi_J3aBpealnaUJNUW26wHSIkFVCorpdvCJmruSPWbNpoEv45B-Q-4m28A7H1L36Ao8YdPadw=w1000-h1333-k-no" alt="Torta red velvet em camadas, com creme branco e morangos" loading="lazy" referrerpolicy="no-referrer"></figure>
+    <div>
+      <h2>Red velvet que <em>chama da vitrine</em></h2>
+      <p>Massa vermelha, creme claro em camadas e morango por cima. Vá de fatia com um café, ou pergunte sobre a torta inteira.</p>
+      <blockquote>“A torta red velvet linda demais.”<cite>Edna O., no Google</cite></blockquote>
+      <div class="acoes"><a class="btn" href="https://wa.me/5547991712466?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20torta%20red%20velvet." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Perguntar pela torta</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="encomendas">
+  <div class="wrap encomenda">
+    <div>
+      <h2>Encomende para a sua festa</h2>
+      <p class="sub">Monte o pedido aqui e ele chega pronto no WhatsApp da padaria. É lá que se combina sabor, valor e retirada.</p>
+      <ol class="passos">
+        <li><span>Marque o que você precisa e para qual dia.</span></li>
+        <li><span>Envie a mensagem pelo WhatsApp.</span></li>
+        <li><span>A equipe confirma os detalhes e o valor com você.</span></li>
+      </ol>
+    </div>
+    <form id="form">
+      <fieldset>
+        <legend>O que você quer encomendar?</legend>
+        <div class="opcoes">
+          <label><input type="checkbox" name="item" value="Bolo de aniversário"><span>Bolo de aniversário</span></label>
+          <label><input type="checkbox" name="item" value="Torta"><span>Torta</span></label>
+          <label><input type="checkbox" name="item" value="Docinhos"><span>Docinhos</span></label>
+          <label><input type="checkbox" name="item" value="Salgados"><span>Salgados</span></label>
+          <label><input type="checkbox" name="item" value="Pães"><span>Pães</span></label>
+        </div>
+      </fieldset>
+      <div class="dupla">
+        <label><span class="rotulo">Para que dia?</span><input type="date" id="dia"></label>
+        <label><span class="rotulo">Quantas pessoas?</span><input type="number" id="pessoas" min="1" inputmode="numeric" placeholder="Ex.: 20"></label>
+      </div>
+      <label><span class="rotulo">Sabor, tema ou observação</span><textarea id="obs" placeholder="Ex.: bolo de chocolate com morango"></textarea></label>
+      <a class="btn" id="enviar" href="https://wa.me/5547991712466" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Enviar pelo WhatsApp</a>
+      <p class="miudo">Peça com alguns dias de antecedência.</p>
+    </form>
+  </div>
+</section>
+
+<section class="bloco salao" id="salao">
+  <div class="wrap">
+    <h2>Suba, sente e fique um pouco</h2>
+    <p class="sub">O salão do andar de cima tem janelões, mesas de madeira e vista para o bairro.</p>
+    <div class="galeria">
+      <figure><div class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMAM05MTdhNsl1kv8WoctS2V_abjk18lvJMONG7jEaxoAa51PUNxotbwH-3jgX9IFTpvAp1Nkvhae9qsYIwI7n90BxKzJKoqaSbZP5E_57Hz87etIvTXA8zXD9cKjQDuP0-1oqpCx3spYa=w1200-h900-k-no" alt="Salão no andar de cima, com mesas e janelas grandes" loading="lazy" referrerpolicy="no-referrer"></div><figcaption>Janelões do piso ao teto</figcaption></figure>
+      <figure><div class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R249jar-caEnus6RVz7xDn4TaqWo0MDogDQoXPz2NYiZarQOfYL5Atkshq9yd7zoFWnyNDIs4vbZFaQLDVDJIbs5TUScI-xe_UxhxrJNJGaRcH1NvU8NjXT74MvbPQsNzm7iCWKXYVbn3D=w700-h933-k-no" alt="Mesas postas com toalha e cadeiras de madeira" loading="lazy" referrerpolicy="no-referrer"></div><figcaption>Mesas para o café em família</figcaption></figure>
+      <figure><div class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RP2P6G8OMUjJVs9fJ3r9ZFVI6niK7gubhdFVNUqiIzxdz_g1IhP0T8ZeNF6x1pYXvZAk3-lFJPZXV5zU5p5RP5VKsTF32K1NtkiM5i8zGJpfpVFkjBo2fc5QtssBtQJM8UdvYW_TqlwsX1=w700-h933-k-no" alt="Escada de madeira com corrimão preto" loading="lazy" referrerpolicy="no-referrer"></div><figcaption>É só subir a escada</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="bloco escuro">
+  <div class="wrap">
+    <h2>Quem foi, <em>contou</em></h2>
+    <p class="sub">Trechos de avaliações publicadas no Google. Nota 4,5 em 395 avaliações.</p>
+    <div class="depos">
+      <figure><blockquote>“Começaram pequenos e hoje tem uma instalação maravilhosa, excelente atendimento.”</blockquote><figcaption>Marcio D.</figcaption></figure>
+      <figure><blockquote>“Que bolo maravilhoso! Caprichosos demais, além de lindo ficou delicioso.”</blockquote><figcaption>Ronei R.</figcaption></figure>
+      <figure><blockquote>“A vista do segundo andar é bem legal, dá pra conversar de forma bem tranquila.”</blockquote><figcaption>Edna O.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<div class="ripado" aria-hidden="true"></div>
+
+<section class="bloco" id="visite">
+  <div class="wrap visita">
+    <div>
+      <h2>Onde estamos</h2>
+      <address>R. José Nazário Luiz, 135<br>São Cristóvão, Barra Velha, SC · 88390-000</address>
+      <table>
+        <caption class="pular">Horário de funcionamento</caption>
+        <tbody>
+          <tr data-d="1 2 3 4 5 6"><td>Segunda a sábado</td><td>06:00 às 20:30</td></tr>
+          <tr data-d="0"><td>Domingo</td><td>06:30 às 20:30</td></tr>
+        </tbody>
+      </table>
+      <p class="extras">Vagas na frente e entrada acessível para cadeira de rodas.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5547991712466?text=Oi!%20Vim%20pelo%20site." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>(47) 99171-2466</a>
+        <a class="btn linha" href="https://www.google.com/maps/dir/?api=1&destination=-26.648031,-48.6875793" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#rota"/></svg>Como chegar</a>
+      </div>
+    </div>
+    <div class="lado">
+      <figure class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TysL9B6pcSmsGbF0s_Bf6lguZQbRd8njSpQb8FJ5IOZXY0yUHfBVbIUjZ2yh0wZicHkBUnX411Jk4dJwRBUsY4UpiZLIzTyxr3Ldfm0XZae_dPgEqCB5w8d8jVpKovzeNSceRoPbBhZZ4=w1200-h900-k-no" alt="Fachada da Leal Panificadora e Confeitaria" loading="lazy" referrerpolicy="no-referrer"></figure>
+      <div class="mapa"><iframe title="Mapa com a localização da Leal Panificadora" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Leal+Panificadora+%26+Confeitaria,+R.+Jos%C3%A9+Naz%C3%A1rio+Luiz,+135,+Barra+Velha&z=16&hl=pt-BR&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Leal</div>
+    <p>Panificadora &amp; Confeitaria · Barra Velha, SC</p>
+    <p class="previa">Versão prévia, criada por <a href="https://atosmilla.github.io/">Atos Milla</a>. Ainda não é o site oficial da empresa.</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn" href="https://wa.me/5547991712466?text=Oi!%20Vim%20pelo%20site." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>WhatsApp</a>
+  <a class="btn linha" href="https://www.google.com/maps/dir/?api=1&destination=-26.648031,-48.6875793" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#rota"/></svg>Rotas</a>
+</div>
+
+<script>
+// Foto que não carregar fica com o fundo de madeira no lugar
+document.querySelectorAll('.foto img').forEach(img => {
+  const falhou = () => img.parentElement.classList.add('falhou');
+  img.addEventListener('error', falhou);
+  if (img.complete && !img.naturalWidth && img.loading !== 'lazy') falhou();
+});
+
+// Aberto ou fechado, pelo horário de Brasília
+(() => {
+  const agora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+  const dia = agora.getDay();
+  const min = agora.getHours() * 60 + agora.getMinutes();
+  const abre = d => d === 0 ? 390 : 360;
+  const hora = m => String(Math.floor(m / 60)) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '');
+  const aberto = min >= abre(dia) && min < 1230;
+  const el = document.getElementById('estado');
+  el.classList.toggle('aberto', aberto);
+  el.querySelector('span').textContent = aberto
+    ? 'Aberta agora, até as 20h30'
+    : 'Fechada agora, abre ' + (min < abre(dia) ? 'hoje às ' + hora(abre(dia)) : 'amanhã às ' + hora(abre((dia + 1) % 7)));
+  document.querySelectorAll('tr[data-d]').forEach(tr => tr.classList.toggle('hoje', tr.dataset.d.split(' ').includes(String(dia))));
+})();
+
+// Encomenda: monta a mensagem do WhatsApp
+(() => {
+  const form = document.getElementById('form');
+  const enviar = document.getElementById('enviar');
+  const dia = document.getElementById('dia');
+  const hoje = new Date();
+  dia.min = new Date(hoje - hoje.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+
+  const atualizar = () => {
+    const itens = [...form.querySelectorAll('input[name=item]:checked')].map(i => i.value);
+    const pessoas = document.getElementById('pessoas').value;
+    const obs = document.getElementById('obs').value.trim();
+    const linhas = ['Oi! Vim pelo site e quero fazer uma encomenda.'];
+    if (itens.length) linhas.push('Itens: ' + itens.join(', '));
+    if (dia.value) linhas.push('Para o dia: ' + dia.value.split('-').reverse().join('/'));
+    if (pessoas) linhas.push('Pessoas: ' + pessoas);
+    if (obs) linhas.push('Observação: ' + obs);
+    enviar.href = 'https://wa.me/5547991712466?text=' + encodeURIComponent(linhas.join('\n'));
+  };
+  form.addEventListener('input', atualizar);
+  form.addEventListener('submit', e => { e.preventDefault(); enviar.click(); });
+  atualizar();
+})();
+</script>
+</body>
+</html>
